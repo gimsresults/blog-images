@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"type": "cover", "title": ["YOUR AD WORKS.", "*YOUR PAGE*", "DOESN'T."], "sub": "Five fixes for the page your Google Ads send people to."},
+  {"type": "text", "title": ["TAPPED YOUR AD.", "*SAW YOUR PAGE.*", "LEFT."], "body": "Someone in Rockingham searches \"aircon repair Rockingham\", taps your ad, lands on your homepage, can't find a phone number and hits back. You still pay for that click."},
+  {"type": "text", "kicker": "Fix 1", "title": ["USE THE WORDS", "*THEY SEARCHED*"], "body": "They searched \"aircon repair Rockingham\". Your page's first line says \"Aircon Repairs in Rockingham\". Now they know they're in the right place."},
+  {"type": "text", "kicker": "Fix 2", "title": ["PHONE NUMBER", "*AT THE TOP*"], "body": "Phones show the top of your page first. Put a tap-to-call button there. (The footer is where phone numbers go to die.)"},
+  {"type": "text", "kicker": "Fix 3", "title": ["ONE AD,", "*ONE PAGE*"], "body": "Aircon ad, aircon page. Solar ad, solar page. Your homepage sells everything, so it sells nothing."},
+  {"type": "text", "kicker": "Fix 4", "title": ["MAKE IT", "*LOAD FAST*"], "body": "Your customer is on 4G in a Cannington car park. Open your page on your own phone. Bored waiting? Your customer already left."},
+  {"type": "text", "kicker": "Fix 5", "title": ["PUT PROOF", "*NEXT TO*", "THE BUTTON"], "body": "Put your Google star rating and a real photo of your van beside the call button. Strangers ring businesses that look real."},
+  {"type": "list", "title": ["*RECAP*"], "items": ["Repeat the search words in your first line", "Tap-to-call button at the top", "One ad, one matching page", "Test load speed on your phone", "Star rating and real photos by the button"]},
+  {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"], "body": "Send us a DM and I'll check your Google Ads account for free.", "keyword": "DM US"}
+ ]
+}

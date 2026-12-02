@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"type": "cover", "title": ["FEED YOUR LOOKALIKE", "*BETTER CUSTOMERS*"], "sub": "Five steps to a Facebook lookalike audience that finds buyers."},
+  {"type": "text", "title": ["A LOOKALIKE COPIES", "*WHOEVER YOU FEED IT*"], "body": "Mark sells pool fencing in Joondalup. He builds a lookalike from his 3,000 page likes. Meta finds more people who click like. Nobody asks for a quote."},
+  {"type": "text", "kicker": "Step 1", "title": ["START WITH", "*PAYING CUSTOMERS*"], "body": "Upload a list of people who paid you, with their emails and phone numbers. A page like shows interest. A payment shows a buyer."},
+  {"type": "text", "kicker": "Step 2", "title": ["KEEP ONLY", "*YOUR BEST ONES*"], "body": "Your best customers paid on time and booked the big jobs. Build the list from them. Leave out the tyre-kickers (you know who they are)."},
+  {"type": "text", "kicker": "Step 3", "title": ["UPLOAD AT LEAST", "*100 PEOPLE*"], "body": "Meta needs at least 100 people in your list to build a lookalike. More real customers give Meta more to copy."},
+  {"type": "text", "kicker": "Step 4", "title": ["RUN", "*ONE LOOKALIKE*"], "body": "Three ad sets at 1%, 3% and 5% split a small budget three ways. Build one 1% lookalike and set your ad location to Perth."},
+  {"type": "text", "kicker": "Step 5", "title": ["YOUR AD PICKS", "*THE BUYER*"], "body": "On lead and call campaigns, Meta treats your lookalike as a suggestion only. So name the job and the suburb in your ad."},
+  {"type": "list", "title": ["*RECAP*"], "items": ["Build lookalikes from paying customers", "Keep only your best customers", "Upload at least 100 people", "Run one 1% lookalike", "Name the job and suburb in your ad"]},
+  {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"], "body": "Send us a DM and I'll check your Facebook and Instagram ads for free.", "keyword": "DM US"}
+ ]
+}

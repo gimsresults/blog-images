@@ -1,0 +1,26 @@
+{
+ "slides": [
+  {"type": "cover", "title": ["CLEAN UP", "*YOUR LISTINGS*", "IN 5 STEPS"],
+   "sub": "So Google and ChatGPT trust your address and phone number."},
+  {"type": "text", "title": ["MOVED SUBURBS.", "*THE INTERNET*", "DIDN'T."],
+   "body": "Sam moved his plumbing business from Coburg to Brunswick. His old address is still on three directory sites. Google sees two addresses and trusts neither."},
+  {"type": "text", "kicker": "Step 1", "title": ["WRITE YOUR", "*DETAILS DOWN*", "ONCE"],
+   "body": "Business name, address, phone, website. Copy them exactly as they appear on your Google profile. Every listing you fix gets these, word for word."},
+  {"type": "text", "kicker": "Step 2", "title": ["SEARCH YOUR", "*OLD PHONE NUMBER*"],
+   "body": "Google your old phone number and old address. Every site that still shows them is a listing to fix. (Expect one you forgot you made.)"},
+  {"type": "text", "kicker": "Step 3", "title": ["CLAIM", "*APPLE MAPS*", "AND BING"],
+   "body": "Apple Maps and Bing Places are free to claim. Paste in your details. Then do Yellow Pages and True Local the same way."},
+  {"type": "text", "kicker": "Step 4", "title": ["ADD ONE", "*INDUSTRY SITE*"],
+   "body": "Pick the site your customers use: hipages for a tradie, Healthengine for a Fitzroy physio. One real site beats 50 random directories."},
+  {"type": "text", "kicker": "Step 5", "title": ["CHANGE ONE,", "*CHANGE THEM ALL*"],
+   "body": "New phone number? Update your Google profile first, then every other listing that same week."},
+  {"type": "list", "title": ["*RECAP*"], "items": [
+    "Write your details down once",
+    "Search your old number and address",
+    "Claim Apple Maps and Bing Places",
+    "Add one site for your industry",
+    "Change one listing, change them all"]},
+  {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"],
+   "body": "Send us a DM and I'll check your Google profile for free.", "keyword": "DM US"}
+ ]
+}

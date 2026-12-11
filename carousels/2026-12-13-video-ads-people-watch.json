@@ -1,13 +1,87 @@
 {
  "slides": [
-  {"type": "cover", "title": ["VIDEO ADS PEOPLE", "*ACTUALLY WATCH*"], "sub": "Five steps for a Facebook video ad. Your phone is enough."},
-  {"type": "text", "title": ["NOBODY WAITS", "*FOR YOUR LOGO*"], "body": "Dave tiles bathrooms in Rockingham. His video ad opens with five seconds of spinning logo. People scroll past before the first tile shows up."},
-  {"type": "text", "kicker": "Step 1", "title": ["FILM IT", "*UPRIGHT*"], "body": "Hold your phone upright, the way people watch Reels. A sideways video shrinks to a thin strip in the middle of the screen."},
-  {"type": "text", "kicker": "Step 2", "title": ["SHOW THE JOB IN", "*THE FIRST SECOND*"], "body": "Open on the finished bathroom or the cracked tile. Put your logo at the end (nobody scrolls back up for a logo)."},
-  {"type": "text", "kicker": "Step 3", "title": ["PUT THE WORDS", "*ON SCREEN*"], "body": "People watch on the bus with the sound off. Add captions so your ad makes sense on mute."},
-  {"type": "text", "kicker": "Step 4", "title": ["KEEP YOUR TEXT", "*IN THE MIDDLE*"], "body": "Instagram covers the top and bottom of a Reel with your name, the caption and buttons. Put your words in the middle of the screen."},
-  {"type": "text", "kicker": "Step 5", "title": ["END WITH", "*ONE ASK*"], "body": "Say the job, the suburb and the next step: \"Leaking shower in Rockingham? Tap Send Message for a quote.\" One ask. Then stop."},
-  {"type": "list", "title": ["*RECAP*"], "items": ["Film upright on your phone", "Show the job in the first second", "Add captions for sound-off viewers", "Keep text in the middle of the screen", "End with the job, suburb and one ask"]},
-  {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"], "body": "Send us a DM and I'll check your Facebook and Instagram ads for free.", "keyword": "DM US"}
+  {
+   "type": "cover",
+   "title": [
+    "VIDEO ADS PEOPLE",
+    "*ACTUALLY WATCH*"
+   ],
+   "sub": "Five steps for a Facebook video ad. Your phone is enough."
+  },
+  {
+   "type": "text",
+   "title": [
+    "NOBODY WAITS",
+    "*FOR YOUR LOGO*"
+   ],
+   "body": "Dave tiles bathrooms in Rockingham. His video ad opens with five seconds of spinning logo. People scroll past before the first tile shows up."
+  },
+  {
+   "type": "text",
+   "kicker": "Step 1",
+   "title": [
+    "FILM IT",
+    "*UPRIGHT*"
+   ],
+   "body": "Hold your phone upright, the way people watch Reels. A sideways video shrinks to a thin strip in the middle of the screen."
+  },
+  {
+   "type": "text",
+   "kicker": "Step 2",
+   "title": [
+    "SHOW THE JOB IN",
+    "*THE FIRST SECOND*"
+   ],
+   "body": "Open on the finished bathroom or the cracked tile. Put your logo at the end (nobody scrolls back up for a logo)."
+  },
+  {
+   "type": "text",
+   "kicker": "Step 3",
+   "title": [
+    "PUT THE WORDS",
+    "*ON SCREEN*"
+   ],
+   "body": "People watch on the bus with the sound off. Add captions so your ad makes sense on mute."
+  },
+  {
+   "type": "text",
+   "kicker": "Step 4",
+   "title": [
+    "KEEP YOUR TEXT",
+    "*IN THE MIDDLE*"
+   ],
+   "body": "Instagram covers the top and bottom of a Reel with your name, the caption and buttons. Put your words in the middle of the screen."
+  },
+  {
+   "type": "text",
+   "kicker": "Step 5",
+   "title": [
+    "END WITH",
+    "*ONE ASK*"
+   ],
+   "body": "Say the job, the suburb and the next step: \"Leaking shower in Rockingham? Tap Send Message for a quote.\" One ask. Then stop."
+  },
+  {
+   "type": "list",
+   "title": [
+    "*RECAP*"
+   ],
+   "items": [
+    "Film upright on your phone",
+    "Open on the job itself",
+    "Add captions for mute",
+    "Keep text mid-screen",
+    "End with one clear ask"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    "WANT A",
+    "*FREE AUDIT?*"
+   ],
+   "body": "Send us a DM and I'll check your Facebook and Instagram ads for free.",
+   "keyword": "DM US"
+  }
  ]
 }

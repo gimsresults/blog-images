@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"type": "cover", "title": ["RED FLAGS ON YOUR", "*GOOGLE PROFILE*"], "sub": "Five broken rules that put your Google listing at risk."},
+  {"type": "text", "title": ["THE RULES", "*NOBODY READS*"], "body": "Google can suspend a Business Profile that breaks its rules. Most owners never read those rules. Here are five to fix first."},
+  {"type": "text", "kicker": "Red flag 1", "title": ["KEYWORDS IN", "*YOUR NAME*"], "body": "\"Mick's Plumbing Joondalup Emergency 24/7\" breaks Google's rules. Use the name on your sign and your van. Extra words can get you suspended."},
+  {"type": "text", "kicker": "Red flag 2", "title": ["A FAKE", "*OFFICE ADDRESS*"], "body": "Google won't accept a virtual office or a PO box. Work from home in Midland? Hide your address and set a service area."},
+  {"type": "text", "kicker": "Red flag 3", "title": ["REVIEWS YOU", "*PAID FOR*"], "body": "Bought reviews break the rules. So does a free coffee for five stars. Google can then show customers a fake review warning on your profile."},
+  {"type": "text", "kicker": "Red flag 4", "title": ["A PHONE NUMBER", "*YOU DON'T OWN*"], "body": "The phone number on your Google profile must be yours. Old web guy's number still on there? Swap in your own. (He stopped answering anyway.)"},
+  {"type": "text", "kicker": "Red flag 5", "title": ["A SERVICE AREA", "*THE SIZE OF WA*"], "body": "Based in Rockingham and ticked Kalgoorlie? Google's guideline is about two hours' drive from your base. List the suburbs you actually drive to."},
+  {"type": "list", "title": ["*RECAP*"], "items": ["Use the name on your sign", "No virtual office or PO box", "No paid or bribed reviews", "A phone number you own", "Service area within two hours' drive"]},
+  {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"], "body": "Send us a DM and I'll check your Google profile for free.", "keyword": "DM US"}
+ ]
+}

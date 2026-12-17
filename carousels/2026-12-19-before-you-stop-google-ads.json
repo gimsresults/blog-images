@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"type": "cover", "title": ["BEFORE YOU STOP", "*YOUR GOOGLE ADS*"], "sub": "Already in Google's top 3? Run these five checks first."},
+  {"type": "text", "title": ["RANKED FIRST.", "*STILL LOST*", "CLICKS."], "body": "Google studied 390 ad pauses in 2012. On average, businesses ranked first for free still lost half their ad clicks. (Yes, Google sells the ads.)"},
+  {"type": "text", "kicker": "Check 1", "title": ["SEARCH FROM", "*ANOTHER SUBURB*"], "body": "Distance changes who Google shows on the map. You're top 3 in Joondalup and nowhere in Midland? Keep your Midland ads on."},
+  {"type": "text", "kicker": "Check 2", "title": ["SEARCH EVERY JOB", "*YOU SELL*"], "body": "You're first for \"plumber Joondalup\". Now search \"hot water repair Joondalup\". Missing from the free results? Keep the ads for that job."},
+  {"type": "text", "kicker": "Check 3", "title": ["COUNT THE ADS", "*ABOVE YOU*"], "body": "Search your main job on your phone. Customers see the ads before they see your free spot. Three ads up there? Keep yours running."},
+  {"type": "text", "kicker": "Check 4", "title": ["COMPARE AD CLICKS", "*WITH FREE CLICKS*"], "body": "Open the \"Paid and organic\" report in Google Ads. It shows ad clicks and free website clicks for each search. Link Google Search Console first."},
+  {"type": "text", "kicker": "Check 5", "title": ["PAUSE ADS FOR", "*ONE JOB ONLY*"], "body": "Pause ads for one job for four weeks. Calls hold steady? Leave those ads off. Calls drop? Turn them on again. (Skip Christmas, it's chaos.)"},
+  {"type": "list", "title": ["*RECAP*"], "items": ["Search from other suburbs", "Search every job you sell", "Count the ads above your free spot", "Compare ad clicks with free clicks", "Pause ads for one job and count calls"]},
+  {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"], "body": "Send us a DM and I'll check your Google Ads account for free.", "keyword": "DM US"}
+ ]
+}

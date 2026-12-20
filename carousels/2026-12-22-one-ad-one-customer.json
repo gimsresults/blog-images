@@ -2,12 +2,12 @@
  "slides": [
   {"type": "cover", "title": ["STOP ADVERTISING", "*TO EVERYONE*"], "sub": "Five steps to aim a Facebook ad at one type of customer."},
   {"type": "text", "title": ["ADS FOR EVERYONE", "*GET IGNORED*"], "body": "Priya paints houses in Parramatta. Her Facebook ad says \"All painting jobs, big or small.\" Nobody reads that line and picks up the phone."},
-  {"type": "text", "kicker": "Step 1", "title": ["PICK ONE TYPE", "*OF CUSTOMER*"], "body": "Priya the painter picks homeowners about to sell. They have a sale date, so they book fast. Pick the type of customer you want more of."},
+  {"type": "text", "kicker": "Step 1", "title": ["PICK ONE TYPE", "*OF CUSTOMER*"], "body": "Priya the painter picks homeowners about to sell. They have a sale date and book fast. Pick the type of customer you want more of."},
   {"type": "text", "kicker": "Step 2", "title": ["NAME THE CUSTOMER", "*IN THE FIRST LINE*"], "body": "\"Selling your house in Parramatta?\" Homeowners about to sell stop and read. Everyone else scrolls past (good, they weren't going to book)."},
   {"type": "text", "kicker": "Step 3", "title": ["SHOW THE PROBLEM", "*IN THE PHOTO*"], "body": "Show a peeling front wall, then the same wall freshly painted. A homeowner with a peeling wall knows the ad is for her."},
   {"type": "text", "kicker": "Step 4", "title": ["LET YOUR AD", "*FIND THE BUYER*"], "body": "Your words and photo tell Meta who to show the ad. By default, interests and gender are only suggestions. Set your location and minimum age."},
   {"type": "text", "kicker": "Step 5", "title": ["NEW CUSTOMER TYPE?", "*NEW AD*"], "body": "Landlords want a fast repaint between tenants. A painter who wants landlords writes a second ad, with its own first line and photo."},
-  {"type": "list", "title": ["*RECAP*"], "items": ["Pick one type of customer per ad", "Name that customer in the first line", "Show that customer's problem in the photo", "Set your location and minimum age", "Write a new ad for each customer type"]},
+  {"type": "list", "title": ["*RECAP*"], "items": ["Pick one customer type per ad", "Name the customer in line one", "Show the problem in the photo", "Set location and minimum age", "New customer type? New ad"]},
   {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"], "body": "Send us a DM and I'll check your Facebook and Instagram ads for free.", "keyword": "DM US"}
  ]
 }

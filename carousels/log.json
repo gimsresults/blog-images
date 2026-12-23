@@ -1,173 +1,182 @@
 [
-  {
-    "date": "2026-10-27",
-    "slug": "2026-10-27-who-google-puts-on-the-map",
-    "topic": "How Google ranks local businesses on the map (relevance, distance, prominence)",
-    "source": "idea-6",
-    "ghl_post_id": "6ade183fc6275d391b036f39",
-    "pillar": "local-seo",
-    "place": "perth"
-  },
-  {
-    "date": "2026-10-30",
-    "slug": "2026-10-30-before-you-hire-an-seo-company",
-    "topic": "Five red flags before hiring an SEO company",
-    "source": "blog:seo-company-perth-what-to-watch-out-for",
-    "ghl_post_id": "6ade184641d89cf433eb1957",
-    "pillar": "local-seo",
-    "place": "perth"
-  },
-  {
-    "date": "2026-11-02",
-    "slug": "2026-11-02-should-you-run-google-ads",
-    "topic": "Five checks before you run Google Ads (is it right for your business)",
-    "source": "idea-9",
-    "pillar": "google-ads",
-    "place": "brisbane",
-    "ghl_post_id": "6ae5deae3626ba493766a613"
-  },
-  {
-    "date": "2026-11-05",
-    "slug": "2026-11-05-facebook-leads-that-book",
-    "topic": "Five fixes so Facebook lead ad enquiries actually book (in-form appointment booking)",
-    "source": "blog:facebook-lead-ads-appointment-booking",
-    "pillar": "meta-ads",
-    "place": "melbourne",
-    "ghl_post_id": "6ae9d2fcf95d8d20ab9c9ba9"
-  },
-  {
-    "date": "2026-11-08",
-    "slug": "2026-11-08-no-profile-no-map",
-    "topic": "Five jobs a Google Business Profile does that a website can't (do I need a profile if I have a website?)",
-    "source": "idea-4",
-    "pillar": "local-seo",
-    "place": "perth",
-    "ghl_post_id": "6aedc7c86b311a7f8a621b13"
-  },
-  {
-    "date": "2026-11-11",
-    "slug": "2026-11-11-did-google-change-your-ads",
-    "topic": "Five Google Ads settings to check after Google moved Search campaigns onto AI Max (Sept 2026)",
-    "source": "idea-3",
-    "pillar": "google-ads",
-    "place": "perth",
-    "ghl_post_id": "6af1bccf494c5accbe04eba1"
-  },
-  {
-    "date": "2026-11-14",
-    "slug": "2026-11-14-meta-ai-edits-your-ads",
-    "topic": "Five checks on the AI edits Meta makes to your ads (new ad terms from 30 Oct 2026, Advantage+ creative, product browsing)",
-    "source": "search",
-    "pillar": "meta-ads",
-    "place": "perth",
-    "ghl_post_id": "6af5b0ba9d4f42c9a14ea78e"
-  },
-  {
-    "date": "2026-11-17",
-    "slug": "2026-11-17-is-seo-worth-it",
-    "topic": "Five checks to tell if local SEO is worth it for your business",
-    "source": "idea-7",
-    "pillar": "local-seo",
-    "place": "perth",
-    "ghl_post_id": "6af9a55c750ba383dd1a5752"
-  },
-  {
-    "date": "2026-11-20",
-    "slug": "2026-11-20-how-google-ads-gets-calls",
-    "topic": "Five steps that turn a Google Ads search into a phone call (searches, Presence location setting, headline, landing page, call tracking)",
-    "source": "idea-30",
-    "pillar": "google-ads",
-    "place": "sydney",
-    "ghl_post_id": "6afd99ce9b16519bac7216d6"
-  },
-  {
-    "date": "2026-11-23",
-    "slug": "2026-11-23-diy-facebook-ads-signs",
-    "topic": "Five signs your DIY Facebook ads are wasting money (Boost button, daily edits resetting learning, no pixel, homepage clicks, 10pm fixing)",
-    "source": "idea-43",
-    "pillar": "meta-ads",
-    "place": "perth",
-    "ghl_post_id": "6b018deab3d9986983640088"
-  },
-  {
-    "date": "2026-11-28",
-    "slug": "2026-11-28-new-business-on-google",
-    "topic": "Five steps for a newly opened business to show up on Google (set up profile, match name to sign, video verification, main category, first 10 reviews)",
-    "source": "idea-13",
-    "pillar": "local-seo",
-    "place": "perth",
-    "ghl_post_id": "6b097760d08ef427e3b1c0df"
-  },
-  {
-    "date": "2026-12-01",
-    "slug": "2026-12-01-fix-the-page-after-the-click",
-    "topic": "Five fixes for the landing page your Google Ads send people to (search words in first line, tap-to-call at top, one ad one page, load speed on phone, proof by the button)",
-    "source": "idea-60",
-    "pillar": "google-ads",
-    "place": "perth",
-    "ghl_post_id": "6b0c19ebf8f0854ff540b912"
-  },
-  {
-    "date": "2026-12-04",
-    "slug": "2026-12-04-feed-your-lookalike",
-    "topic": "Five steps to a Facebook lookalike audience that finds buyers (paying customers, best ones only, 100+ people, one 1% lookalike, ad names job and suburb)",
-    "source": "idea-49",
-    "pillar": "meta-ads",
-    "place": "perth",
-    "ghl_post_id": "6b100e8a56893086fb5765b0"
-  },
-  {
-    "date": "2026-12-07",
-    "slug": "2026-12-07-same-details-everywhere",
-    "topic": "Five steps to clean up your business listings so name, address and phone match everywhere (write details once, search old number/address, claim Apple Maps and Bing Places, one industry site, change one change all)",
-    "source": "idea-16",
-    "pillar": "local-seo",
-    "place": "melbourne",
-    "ghl_post_id": "6b1402ed8cb8b0159724ce32"
-  },
-  {
-    "date": "2026-12-10",
-    "slug": "2026-12-10-google-or-facebook-first",
-    "topic": "Five checks to decide whether to start with Google Ads or Facebook ads (people search for your job, urgent job, work looks good in a photo, nobody searches for it yet, tight budget)",
-    "source": "idea-54",
-    "pillar": "google-ads",
-    "place": "perth",
-    "ghl_post_id": "6b17f7f0e69ad9e8d398fe2e"
-  },
-  {
-    "date": "2026-12-13",
-    "slug": "2026-12-13-video-ads-people-watch",
-    "topic": "Five steps for a Facebook/Instagram video ad people watch (film upright, show the job in the first second, captions for sound off, keep text mid-screen clear of buttons, end with job + suburb + one ask)",
-    "source": "idea-52",
-    "pillar": "meta-ads",
-    "place": "perth",
-    "ghl_post_id": "6b1bec350274d79f98269673"
-  },
-  {
-    "date": "2026-12-16",
-    "slug": "2026-12-16-google-profile-red-flags",
-    "topic": "Five red flags that break Google Business Profile rules (keywords in business name, virtual office or PO box address, paid or incentivised reviews, phone number you don't own, service area beyond about two hours' drive)",
-    "source": "idea-20",
-    "pillar": "local-seo",
-    "place": "perth",
-    "ghl_post_id": "6b1fe07095a7f7889546fdb7"
-  },
-  {
-    "date": "2026-12-19",
-    "slug": "2026-12-19-before-you-stop-google-ads",
-    "topic": "Five checks before you stop Google Ads once you rank in Google's top 3 (search from other suburbs, search every job, count ads above you, Paid and organic report, pause one job's ads for four weeks)",
-    "source": "idea-47",
-    "pillar": "google-ads",
-    "place": "perth",
-    "ghl_post_id": "6b23d4c96e6ccb162b66b2a4"
-  },
-  {
-    "date": "2026-12-22",
-    "slug": "2026-12-22-one-ad-one-customer",
-    "topic": "Five steps to aim a Facebook ad at one type of customer (pick one customer type, name the customer in the first line, show the problem in the photo, let the ad do the targeting, new ad per customer type)",
-    "source": "idea-57",
-    "pillar": "meta-ads",
-    "place": "sydney",
-    "ghl_post_id": "6b27c9940d2930eb8d083dfe"
-  }
+ {
+  "date": "2026-10-27",
+  "slug": "2026-10-27-who-google-puts-on-the-map",
+  "topic": "How Google ranks local businesses on the map (relevance, distance, prominence)",
+  "source": "idea-6",
+  "ghl_post_id": "6ade183fc6275d391b036f39",
+  "pillar": "local-seo",
+  "place": "perth"
+ },
+ {
+  "date": "2026-10-30",
+  "slug": "2026-10-30-before-you-hire-an-seo-company",
+  "topic": "Five red flags before hiring an SEO company",
+  "source": "blog:seo-company-perth-what-to-watch-out-for",
+  "ghl_post_id": "6ade184641d89cf433eb1957",
+  "pillar": "local-seo",
+  "place": "perth"
+ },
+ {
+  "date": "2026-11-02",
+  "slug": "2026-11-02-should-you-run-google-ads",
+  "topic": "Five checks before you run Google Ads (is it right for your business)",
+  "source": "idea-9",
+  "pillar": "google-ads",
+  "place": "brisbane",
+  "ghl_post_id": "6ae5deae3626ba493766a613"
+ },
+ {
+  "date": "2026-11-05",
+  "slug": "2026-11-05-facebook-leads-that-book",
+  "topic": "Five fixes so Facebook lead ad enquiries actually book (in-form appointment booking)",
+  "source": "blog:facebook-lead-ads-appointment-booking",
+  "pillar": "meta-ads",
+  "place": "melbourne",
+  "ghl_post_id": "6ae9d2fcf95d8d20ab9c9ba9"
+ },
+ {
+  "date": "2026-11-08",
+  "slug": "2026-11-08-no-profile-no-map",
+  "topic": "Five jobs a Google Business Profile does that a website can't (do I need a profile if I have a website?)",
+  "source": "idea-4",
+  "pillar": "local-seo",
+  "place": "perth",
+  "ghl_post_id": "6aedc7c86b311a7f8a621b13"
+ },
+ {
+  "date": "2026-11-11",
+  "slug": "2026-11-11-did-google-change-your-ads",
+  "topic": "Five Google Ads settings to check after Google moved Search campaigns onto AI Max (Sept 2026)",
+  "source": "idea-3",
+  "pillar": "google-ads",
+  "place": "perth",
+  "ghl_post_id": "6af1bccf494c5accbe04eba1"
+ },
+ {
+  "date": "2026-11-14",
+  "slug": "2026-11-14-meta-ai-edits-your-ads",
+  "topic": "Five checks on the AI edits Meta makes to your ads (new ad terms from 30 Oct 2026, Advantage+ creative, product browsing)",
+  "source": "search",
+  "pillar": "meta-ads",
+  "place": "perth",
+  "ghl_post_id": "6af5b0ba9d4f42c9a14ea78e"
+ },
+ {
+  "date": "2026-11-17",
+  "slug": "2026-11-17-is-seo-worth-it",
+  "topic": "Five checks to tell if local SEO is worth it for your business",
+  "source": "idea-7",
+  "pillar": "local-seo",
+  "place": "perth",
+  "ghl_post_id": "6af9a55c750ba383dd1a5752"
+ },
+ {
+  "date": "2026-11-20",
+  "slug": "2026-11-20-how-google-ads-gets-calls",
+  "topic": "Five steps that turn a Google Ads search into a phone call (searches, Presence location setting, headline, landing page, call tracking)",
+  "source": "idea-30",
+  "pillar": "google-ads",
+  "place": "sydney",
+  "ghl_post_id": "6afd99ce9b16519bac7216d6"
+ },
+ {
+  "date": "2026-11-23",
+  "slug": "2026-11-23-diy-facebook-ads-signs",
+  "topic": "Five signs your DIY Facebook ads are wasting money (Boost button, daily edits resetting learning, no pixel, homepage clicks, 10pm fixing)",
+  "source": "idea-43",
+  "pillar": "meta-ads",
+  "place": "perth",
+  "ghl_post_id": "6b018deab3d9986983640088"
+ },
+ {
+  "date": "2026-11-28",
+  "slug": "2026-11-28-new-business-on-google",
+  "topic": "Five steps for a newly opened business to show up on Google (set up profile, match name to sign, video verification, main category, first 10 reviews)",
+  "source": "idea-13",
+  "pillar": "local-seo",
+  "place": "perth",
+  "ghl_post_id": "6b097760d08ef427e3b1c0df"
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "2026-12-01-fix-the-page-after-the-click",
+  "topic": "Five fixes for the landing page your Google Ads send people to (search words in first line, tap-to-call at top, one ad one page, load speed on phone, proof by the button)",
+  "source": "idea-60",
+  "pillar": "google-ads",
+  "place": "perth",
+  "ghl_post_id": "6b0c19ebf8f0854ff540b912"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "2026-12-04-feed-your-lookalike",
+  "topic": "Five steps to a Facebook lookalike audience that finds buyers (paying customers, best ones only, 100+ people, one 1% lookalike, ad names job and suburb)",
+  "source": "idea-49",
+  "pillar": "meta-ads",
+  "place": "perth",
+  "ghl_post_id": "6b100e8a56893086fb5765b0"
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "2026-12-07-same-details-everywhere",
+  "topic": "Five steps to clean up your business listings so name, address and phone match everywhere (write details once, search old number/address, claim Apple Maps and Bing Places, one industry site, change one change all)",
+  "source": "idea-16",
+  "pillar": "local-seo",
+  "place": "melbourne",
+  "ghl_post_id": "6b1402ed8cb8b0159724ce32"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "2026-12-10-google-or-facebook-first",
+  "topic": "Five checks to decide whether to start with Google Ads or Facebook ads (people search for your job, urgent job, work looks good in a photo, nobody searches for it yet, tight budget)",
+  "source": "idea-54",
+  "pillar": "google-ads",
+  "place": "perth",
+  "ghl_post_id": "6b17f7f0e69ad9e8d398fe2e"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "2026-12-13-video-ads-people-watch",
+  "topic": "Five steps for a Facebook/Instagram video ad people watch (film upright, show the job in the first second, captions for sound off, keep text mid-screen clear of buttons, end with job + suburb + one ask)",
+  "source": "idea-52",
+  "pillar": "meta-ads",
+  "place": "perth",
+  "ghl_post_id": "6b1bec350274d79f98269673"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "2026-12-16-google-profile-red-flags",
+  "topic": "Five red flags that break Google Business Profile rules (keywords in business name, virtual office or PO box address, paid or incentivised reviews, phone number you don't own, service area beyond about two hours' drive)",
+  "source": "idea-20",
+  "pillar": "local-seo",
+  "place": "perth",
+  "ghl_post_id": "6b1fe07095a7f7889546fdb7"
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "2026-12-19-before-you-stop-google-ads",
+  "topic": "Five checks before you stop Google Ads once you rank in Google's top 3 (search from other suburbs, search every job, count ads above you, Paid and organic report, pause one job's ads for four weeks)",
+  "source": "idea-47",
+  "pillar": "google-ads",
+  "place": "perth",
+  "ghl_post_id": "6b23d4c96e6ccb162b66b2a4"
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "2026-12-22-one-ad-one-customer",
+  "topic": "Five steps to aim a Facebook ad at one type of customer (pick one customer type, name the customer in the first line, show the problem in the photo, let the ad do the targeting, new ad per customer type)",
+  "source": "idea-57",
+  "pillar": "meta-ads",
+  "place": "sydney",
+  "ghl_post_id": "6b27c9940d2930eb8d083dfe"
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "2026-12-25-google-changes-2026",
+  "topic": "Four Google changes from 2026 to use now, plus one that never changes (answer suggested-edit emails within 4 days, check view counts on Google posts, add Messenger under Chat, don't panic after the December 2026 core update, ring customers back)",
+  "source": "idea-19",
+  "pillar": "local-seo",
+  "place": "perth",
+  "ghl_post_id": "6b2bbe4a269295aa65e8ce52"
+ }
 ]

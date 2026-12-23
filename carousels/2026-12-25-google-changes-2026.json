@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"type": "cover", "title": ["GOOGLE CHANGED", "*4 THINGS*", "THIS YEAR"], "sub": "What changed on your Google listing in 2026, and what to do about each one."},
+  {"type": "text", "title": ["IGNORE GOOGLE'S EMAIL?", "*GOOGLE DECIDES*"], "body": "Someone suggests new opening hours for Dan's plumbing business in Joondalup. Dan ignores Google's email. Four days later, Google can publish the change anyway."},
+  {"type": "text", "kicker": "Change 1", "title": ["ANSWER GOOGLE'S EMAILS", "*WITHIN 4 DAYS*"], "body": "Since September, Google gives you four days to accept or reject a suggested edit to your listing. Miss the deadline and Google decides for you."},
+  {"type": "text", "kicker": "Change 2", "title": ["YOUR GOOGLE POSTS", "*NOW SHOW VIEWS*"], "body": "Each post on your Google profile now shows how many people saw it (posts from the last 18 months). Post more of what gets seen."},
+  {"type": "text", "kicker": "Change 3", "title": ["ADD MESSENGER", "*TO YOUR PROFILE*"], "body": "Since November, you can add Facebook Messenger to your Google profile, under Chat. Some customers won't ring. Let them message (you reply after the job)."},
+  {"type": "text", "kicker": "Change 4", "title": ["GOOGLE'S DECEMBER UPDATE", "*IS FINISHED*"], "body": "Google's core update ran for 16 days and finished on 18 December. Rankings moved. Don't rewrite your website in a panic. Wait for January's numbers."},
+  {"type": "text", "kicker": "What never changes", "title": ["RING PEOPLE", "*BACK*"], "body": "Whitespark studied Google reviews for 1,200 businesses. For plumbers, 61% of bad reviews were about poor communication. Ring customers back the same day."},
+  {"type": "list", "title": ["*RECAP*"], "items": ["Answer Google's edit emails within 4 days", "Check the views on each Google post", "Add Messenger under Chat on your profile", "Don't panic over Google's December update", "Ring customers back the same day"]},
+  {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"], "body": "Send us a DM and I'll check your Google profile for free.", "keyword": "DM US"}
+ ]
+}

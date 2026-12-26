@@ -1,13 +1,88 @@
 {
  "slides": [
-  {"type": "cover", "title": ["GOOGLE ADS", "*IN ONE MINUTE*"], "sub": "Five parts, from the search to your phone ringing."},
-  {"type": "text", "title": ["9PM IN SCARBOROUGH.", "*AN AUCTION*", "JUST RAN."], "body": "Someone typed \"emergency electrician near me\". Google ran an ad auction for that one search before showing a single ad."},
-  {"type": "text", "kicker": "Part 1", "title": ["YOU PICK", "*THE SEARCHES*"], "body": "Your keywords tell Google which searches you want, like \"electrician Osborne Park\". Add negative keywords for searches you don't want, like \"electrician course\"."},
-  {"type": "text", "kicker": "Part 2", "title": ["EVERY SEARCH", "*STARTS AN AUCTION*"], "body": "Google ranks ads on your bid and how useful your ad and page are. A cheaper, better ad can win the top spot."},
-  {"type": "text", "kicker": "Part 3", "title": ["YOU PAY", "*ONLY FOR CLICKS*"], "body": "Someone sees your ad and scrolls past? You pay nothing. You pay when they click to your website or tap to call."},
-  {"type": "text", "kicker": "Part 4", "title": ["SEND THE CLICK", "*TO THE RIGHT PAGE*"], "body": "Send each click to a page about that exact job, with your number at the top. Your homepage makes them hunt. (They won't.)"},
-  {"type": "text", "kicker": "Part 5", "title": ["TELL GOOGLE", "*WHAT A LEAD IS*"], "body": "Track phone calls and form enquiries as primary conversions. Google uses them to set your bids. Track nothing and Google has nothing to aim for."},
-  {"type": "list", "title": ["*RECAP*"], "items": ["Keywords pick the searches you show on", "Every search runs its own auction", "A better ad can beat a bigger bid", "You pay only when someone clicks", "Send each click to a page for that job", "Track calls and forms as leads"]},
-  {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"], "body": "Send us a DM and I'll check your Google Ads account for free.", "keyword": "DM US"}
+  {
+   "type": "cover",
+   "title": [
+    "GOOGLE ADS",
+    "*IN ONE MINUTE*"
+   ],
+   "sub": "Five parts, from the search to your phone ringing."
+  },
+  {
+   "type": "text",
+   "title": [
+    "9PM IN SCARBOROUGH.",
+    "*AN AUCTION*",
+    "JUST RAN."
+   ],
+   "body": "Someone typed \"emergency electrician near me\". Google ran an ad auction for that one search before showing a single ad."
+  },
+  {
+   "type": "text",
+   "kicker": "Part 1",
+   "title": [
+    "YOU PICK",
+    "*THE SEARCHES*"
+   ],
+   "body": "Your keywords tell Google which searches you want, like \"electrician Osborne Park\". Add negative keywords for searches you don't want, like \"electrician course\"."
+  },
+  {
+   "type": "text",
+   "kicker": "Part 2",
+   "title": [
+    "EVERY SEARCH",
+    "*STARTS AN AUCTION*"
+   ],
+   "body": "Google ranks ads on your bid and how useful your ad and page are. A cheaper, better ad can win the top spot."
+  },
+  {
+   "type": "text",
+   "kicker": "Part 3",
+   "title": [
+    "YOU PAY",
+    "*ONLY FOR CLICKS*"
+   ],
+   "body": "Someone sees your ad and scrolls past? You pay nothing. You pay when they click to your website or tap to call."
+  },
+  {
+   "type": "text",
+   "kicker": "Part 4",
+   "title": [
+    "SEND THE CLICK",
+    "*TO THE RIGHT PAGE*"
+   ],
+   "body": "Send each click to a page about that exact job, with your number at the top. Your homepage makes them hunt. (They won't.)"
+  },
+  {
+   "type": "text",
+   "kicker": "Part 5",
+   "title": [
+    "TELL GOOGLE",
+    "*WHAT A LEAD IS*"
+   ],
+   "body": "Track phone calls and form enquiries as primary conversions. Google uses them to set your bids. Track nothing and Google has nothing to aim for."
+  },
+  {
+   "type": "list",
+   "title": [
+    "*RECAP*"
+   ],
+   "items": [
+    "Keywords pick your searches",
+    "Every search is an auction",
+    "You pay only for clicks",
+    "Send clicks to the job's page",
+    "Track calls and forms as leads"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    "WANT A",
+    "*FREE AUDIT?*"
+   ],
+   "body": "Send us a DM and I'll check your Google Ads account for free.",
+   "keyword": "DM US"
+  }
  ]
 }

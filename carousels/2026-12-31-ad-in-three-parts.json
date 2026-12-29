@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"type": "cover", "title": ["WRITE YOUR AD", "*IN THREE PARTS*"], "sub": "Their problem, what waiting costs them, how you fix it."},
+  {"type": "text", "title": ["MOST ADS START", "*WITH THE BUSINESS*"], "body": "Dan, a Joondalup plumber, opens his Facebook ad with \"15 years experience.\" Nobody with a blocked drain stops scrolling for that."},
+  {"type": "text", "kicker": "Part 1: Problem", "title": ["OPEN WITH", "*THEIR PROBLEM*"], "body": "\"Shower draining slow in Joondalup?\" Anyone with that shower stops scrolling. Write the problem the way your customer says it out loud."},
+  {"type": "text", "kicker": "Part 2: Cost", "title": ["SAY WHAT WAITING", "*COSTS THEM*"], "body": "\"Leave a slow drain and it blocks completely.\" (On a Sunday night, naturally.) Name the cost your customer already worries about. No scare stories."},
+  {"type": "text", "kicker": "Part 3: Fix", "title": ["THEN SAY", "*HOW YOU FIX IT*"], "body": "\"We clear it the same day. Fixed price before we start.\" Your business gets its mention here, once the reader already cares."},
+  {"type": "text", "kicker": "Placement", "title": ["THE PROBLEM GOES", "*IN LINE ONE*"], "body": "Facebook shows a line or two, then hides the rest behind \"See more\". Put the problem below that cut and nobody reads it."},
+  {"type": "text", "kicker": "Last line", "title": ["END WITH", "*ONE ASK*"], "body": "\"Send us a photo of the drain and we'll quote today.\" Give people two choices and they pick neither."},
+  {"type": "list", "title": ["*RECAP*"], "items": ["Open with their problem", "Say what waiting costs them", "Then say how you fix it", "Put the problem in line one", "End with one ask"]},
+  {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"], "body": "Send us a DM and I'll check your Facebook and Instagram ads for free.", "keyword": "DM US"}
+ ]
+}

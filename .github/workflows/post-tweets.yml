@@ -2,6 +2,12 @@ name: Post tweets
 
 on:
   schedule:
+    # Post times (Perth, UTC+8): 09:40, 14:20, 18:00. Two tries each, 10 minutes apart.
+    # These replace the old Cloudflare worker "gims-tweet-timer".
+    - cron: "40,50 1 * * *"
+    - cron: "20,30 6 * * *"
+    - cron: "0,10 10 * * *"
+    # Backup: every 15 minutes, in case GitHub delays or skips a run above.
     - cron: "*/15 * * * *"
   push:
     branches: [main]

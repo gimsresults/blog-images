@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"type": "cover", "title": ["3 THINGS THAT", "*MOVE YOU UP*", "GOOGLE MAPS"], "sub": "Three settings you control, from a 2026 survey of local SEO experts."},
+  {"type": "text", "title": ["WRONG CATEGORY,", "*WRONG SEARCHES*"], "body": "Mick's electrical business in Midland is listed on Google as \"Contractor\". Someone types \"electrician Midland\" and Google shows three other electricians."},
+  {"type": "text", "kicker": "Thing 1", "title": ["PICK THE RIGHT", "*MAIN CATEGORY*"], "body": "A 2026 survey of local SEO experts ranked your main Google category first. Pick the exact job people type: Electrician, Plumber, Dentist."},
+  {"type": "text", "kicker": "Thing 2", "title": ["LIST THE HOURS", "*YOU ANSWER*"], "body": "Experts rank \"open when someone searches\" in the top five. Take calls until 9pm? List 9pm on Google, and pick up. (Yes, at 8:55pm too.)"},
+  {"type": "text", "kicker": "Thing 3", "title": ["GET REVIEWS", "*WITH WORDS*"], "body": "Your star rating and number of written reviews both make the top 10. Ask every happy customer for a review the day you finish the job."},
+  {"type": "text", "kicker": "The one you can't move", "title": ["DISTANCE", "*RANKS SECOND*"], "body": "How close you are to the person searching ranks second. You can't move your shop to Osborne Park. Fix your category, hours and reviews instead."},
+  {"type": "text", "kicker": "Skip this one", "title": ["KEEP KEYWORDS", "*OUT OF YOUR NAME*"], "body": "Keywords in your Google business name rank third. They also break Google's rules. \"Mick's Best Electrician Midland\" gets reported, then suspended."},
+  {"type": "list", "title": ["*RECAP*"], "items": ["Pick the right main category", "List the hours you answer", "Get reviews with words in them", "Distance is out of your hands", "Keep keywords out of your name"]},
+  {"type": "cta", "title": ["WANT A", "*FREE AUDIT?*"], "body": "Send us a DM and I'll check your Google profile for free.", "keyword": "DM US"}
+ ]
+}
